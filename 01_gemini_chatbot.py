@@ -2,6 +2,7 @@ import streamlit as st
 import os
 import google.generativeai as genai
 from dotenv import load_dotenv
+st.secrets["GEMINI_API_KEY"]
 
 # ---------------- Setup ---------------- #
 load_dotenv()
